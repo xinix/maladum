@@ -23,7 +23,7 @@ const language = useLanguage()
 const i18n = useI18n()
 const tokens = useTokens()
 
-const langs = ['en', 'fr']
+const langs = ['en', 'nl', 'fr', 'de', 'es', 'it']
 
 function onSave() {
     theme.save()
