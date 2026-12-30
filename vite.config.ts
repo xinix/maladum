@@ -17,7 +17,7 @@ export default defineConfig({
     server: {
         host: 'maladum.test',
         open: true,
-        port: 8765,
+        port: 8766,
     },
     base: '/maladum/',
     build: {
