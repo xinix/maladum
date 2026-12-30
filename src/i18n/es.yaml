@@ -1,0 +1,799 @@
+back: Volver
+preferences: Preferencias
+filter: Filtro
+apply: Aplicar filtro
+theme: Tema
+about: Acerca de
+light_mode: Modo claro
+dark_mode: Modo oscuro
+owned_products: Mi colección de Maladum
+clear_filter: Borrar filtro
+search_placeholder: Buscar ...
+search_results: Resultados de la búsqueda
+install_app: Instalar la app
+buy-me-a-coffee: Invítame a un café
+buy-now: Comprar ahora
+copyright: "Todos los diseños &copy; Battle Systems &#8482; 2022."
+this-is-free: >-
+  Esta es una app no oficial de Maladum. Es completamente gratuita y siempre lo será.
+lang: Idioma
+en: English
+nl: Nederlands
+fr: Français
+de: Deutsch
+es: Español
+it: Italiano
+translated-by: Traducido por
+translator: Claude (IA)
+about-me: >-
+  ¡Hola! Me llamo Nico y me encantan Core Space y Maladum. Desde que vi Core Space por primera vez en
+  <a href="https://www.orderofgamers.com/games/core-space/" target="_blank">the Esoteric Order of
+  Gamers</a> me enganché. Compré el juego básico y todas las expansiones disponibles. En 2020 apoyé el
+  Kickstarter de First Born y también me lo llevé todo 😋.<br><br>En 2022 me ofrecí como voluntario para
+  hacer demostraciones de First Born en la feria Spiel de Essen, Alemania, y tuve la suerte de ser
+  elegido. Enseñé el juego durante dos días y pude trabajar con Colin, Steward y Simon. Después de Essen
+  se me ocurrió crear una app para Core Space en la que los jugadores pudieran consultar las fichas de
+  objeto que encuentran en el juego y obtener una explicación detallada de los símbolos. Unos años más
+  tarde conseguí todo lo de Maladum y decidí hacer también una app para ese juego.
+no_result: "Esto no es lo que buscabas, pero nosotros tampoco hemos podido encontrarlo."
+maladum: "Maladum Dungeons of Enveron Caja de inicio"
+beasts: "Expansión Beasts of Enveron"
+adventure: "Expansión Of Ale and Adventure"
+vaults: "Expansión Beyond the Vaults"
+buy: Comprar
+filter_buy: Filtrar por precio de compra
+sell: Vender
+filter_sell: Filtrar por precio de venta
+rarity: Rareza
+tuto: Tutorial
+tutorial_only: Mostrar solo los objetos usados en el tutorial
+common: Común
+uncommon: Poco común
+rare: Raro
+exclusive: Exclusivo
+f_size: Tamaño
+xxs: XXS
+xs: XS
+sm: SM
+md: MD
+lg: LG
+xl: XL
+xxl: XXL
+color: Color
+blue: Armas
+red: Equipo
+yellow: Armadura
+purple: Gemas
+grey: Trampas
+rarity_common: Objeto común - después del tutorial, guárdalo en la bolsa de fichas
+rarity_uncommon: Objeto poco común - guárdalo en una bolsa aparte con los demás objetos poco comunes
+rarity_rare: Objeto raro - guárdalo en una bolsa aparte con los demás objetos raros
+rarity_exclusive: Objeto exclusivo - guárdalo en una bolsa aparte con los demás objetos exclusivos
+tutorial: Objeto del tutorial - destroquela estos primero y sigue las instrucciones del cuaderno «Learn to Play»
+armour: >-
+  <strong>Armadura:</strong>
+  Un valor de armadura física reduce el número de impactos contra su portador en la cantidad indicada.
+  También limita su capacidad para lanzar hechizos.
+melee: >-
+  Si tu personaje tiene un icono de combate sin armas en su tablero o en su espacio de armadura, puedes
+  usarlo y tirar tantos dados como indique el número de su interior.<br><br>También puedes elegir una de
+  las armas cuerpo a cuerpo de tu personaje para atacar, usando el número de dados indicado.
+forceful_melee: >-
+  Si tu personaje tiene un icono de combate sin armas en su tablero o en su espacio de armadura, puedes
+  usarlo y tirar tantos dados como indique el número de su interior. Si el icono está rodeado por un
+  estallido como este, puede usarse para dar un golpe <strong>contundente</strong>. El ataque tirará un
+  dado adicional, pero existe la posibilidad de que el arma se rompa.<br><br>
+  Si en un ataque cuerpo a cuerpo contundente se obtienen dos o más pifias (💀), el arma se rompe. El
+  ataque actual se resuelve con normalidad y después se pone la ficha boca abajo.<br><br>
+  Los objetos rotos no pueden usarse mientras lo estén. Deben repararse en el Gremio de Artesanos después
+  de la partida.
+ranged: >-
+  <strong>Ataque a distancia:</strong> Para realizar un ataque a distancia, elige un objetivo dentro del
+  alcance y en línea de visión (LdV) que no esté trabado con tu personaje. Si estás trabado con uno o más
+  enemigos al realizar un ataque a distancia, estos realizan un ataque de oportunidad contra ti una vez
+  resuelto tu disparo.<br><br>El modificador más habitual de los ataques a distancia es la cobertura. La
+  cobertura parcial reduce en 1 el número de impactos contra un objetivo. Siempre se aplica antes que
+  cualquier otro modificador, como la armadura.
+ranged_1: >-
+  <strong>Corto alcance:</strong>
+  Esta arma puede realizar un ataque a distancia hasta a 5 casillas, la longitud de la regla corta. El arma
+  tirará {0} dados.
+ranged_2: >-
+  <strong>Medio alcance:</strong>
+  Esta arma puede realizar un ataque a distancia de 6 a 13 casillas, la longitud de la regla más larga. El
+  arma tirará {0} dados.
+ranged_3: >-
+  <strong>Largo alcance:</strong>
+  Esta arma puede realizar un ataque a distancia a 14 casillas o más, cualquier distancia superior a la de
+  la regla larga. El arma tirará {0} dados.
+x_dice: >-
+  <strong>+X dados:</strong>
+  Suele aparecer junto al icono de <strong>Canalizar</strong>. El ataque puede tirar tantos dados
+  adicionales como clavijas de Magia se gasten.
+ammunition: >-
+  <strong>Munición:</strong>
+  Este icono indica que un arma necesita munición. Si al usar el arma obtienes una pifia (💀) en el dado
+  azul, debes descartar una de estas fichas de tu inventario. Si no tienes ninguna ficha que descartar, el
+  arma no puede usarse.
+balanced: >-
+  <strong>Equilibrada:</strong>
+  Esta arma tira +1 dado cuando se lanza.
+bludgeoning: >-
+  <strong>Aplastante:</strong>
+  Si este ataque obtiene un impacto crítico, el objetivo queda Fatigado, aunque no se haya causado
+  daño.<br><br>
+  El objetivo recibe un contador de Fatigado adicional por cada daño causado.<br><br>
+  Este ataque tira un dado adicional al atacar elementos de escenografía.
+book: >-
+  <strong>Libro:</strong>
+  En la siguiente Fase de mercado tras obtener esta ficha, tira el dado de Magia para ver qué secretos
+  literarios has descubierto. Si la ficha es Poco común, suma 1 a la tirada. Si es Rara o Exclusiva, suma 2.
+  <ul>
+  <li>1-2: El libro no vale nada: descártalo.</li>
+  <li>3-5: El libro se vende por tantos Guilders como el número obtenido.</li>
+  <li>6-7: Un Aventurero de tu elección gana 1 de Experiencia. Descarta el libro.</li>
+  <li>8: Encuentras información sobre un artefacto antiguo. Añade una ficha de recurso de reliquia al azar a
+  la bolsa de fichas y descarta el libro.</li>
+  </ul>
+burning: >-
+  <strong>Ardiente:</strong> Si este ataque obtiene un impacto crítico, el objetivo queda Ardiendo, aunque no
+  se haya causado daño. El equipo con este icono se considera una fuente de fuego.
+camouflage: >-
+  Este personaje solo puede ser objetivo de ataques a distancia realizados desde corto alcance.
+channel: >-
+  <strong>Canalizar:</strong>
+  Este icono aparece junto a otros atributos o capacidades. Debe gastarse al menos una clavija de Magia para
+  usar el atributo o activar la capacidad. Si una capacidad tiene un valor X, pueden gastarse clavijas
+  adicionales para mejorar el efecto. Recuerda tirar el dado de Magia al usar este objeto.
+forbidden_channel: >-
+  Las capacidades con el icono negro de Canalización prohibida funcionan igual que Canalizar (descarta al menos
+  una clavija de Magia para usar la capacidad), pero debe tirarse el dado de Magia prohibida en lugar del dado
+  de Magia normal.
+cleave: >-
+  <strong>Hendir:</strong>
+  Si un ataque cuerpo a cuerpo con esta arma derrota a un enemigo, puedes resolver el mismo ataque contra otro
+  enemigo válido, quitando un impacto de la tirada. Puedes continuar hasta que no derrotes a un enemigo o no
+  queden enemigos válidos.
+crafting: >-
+  <strong>Fabricación (recurso):</strong>
+  Este objeto se usa como ingrediente para fabricar o necesita recursos para ser fabricado. La letra y el color
+  determinan el tipo de recurso. Los objetos numerados se usan para fabricar reliquias únicas.
+creature: >-
+  <strong>Criatura:</strong>
+  Salvo que se indique lo contrario, este personaje no puede Abrir puertas, Buscar, usar equipo ni Interactuar
+  con la escenografía.
+cumbersome: >-
+  <strong>Engorrosa:</strong>
+  Si un ataque con esta arma obtiene alguna pifia (💀) y no se rompe, gira esta ficha 180 grados. No puede usarse
+  en esta posición. Se necesita una acción sin esfuerzo para volver a preparar el arma.<br><br>
+  Las armas engorrosas no pueden lanzarse.
+curse: >-
+  <strong>Maldición:</strong>
+  Si esta arma obtiene un impacto crítico, el objetivo queda Maldito, aunque no se haya causado daño.
+darkness: >-
+  <strong>Oscuridad:</strong>
+  Trata este objeto como un contador de oscuridad. Se mueve con el personaje que lo lleve y afecta a la zona a
+  corto alcance de la forma habitual.
+light: >-
+  <strong>Luz:</strong>
+  Trata este objeto como un contador de luz. Se mueve con el personaje que lo lleve y afecta a la zona a corto
+  alcance de la forma habitual.
+defensive_re_roll: >-
+  <strong>Repetición defensiva:</strong>
+  El personaje puede obligar a repetir la tirada de un único dado en cualquier ataque realizado contra él, salvo
+  que el ataque ignore la armadura física. Los impactos críticos no pueden repetirse.
+melee_re_roll: >-
+  <strong>Repetición cuerpo a cuerpo:</strong>
+  El personaje puede usar esta arma para realizar un ataque cuerpo a cuerpo con el número de dados indicado.
+  Además, puede repetir la tirada de un único dado de combate cada vez que use el arma para atacar.
+discard: >-
+  <strong>Descartar:</strong>
+  Cuando se haya usado este objeto, devuélvelo a la reserva.
+effortless: >-
+  <strong>Sin esfuerzo:</strong>
+  Este objeto puede usarse como una acción sin esfuerzo.
+objective: >-
+  <strong>Objetivo:</strong>
+  Las fichas de objetivo se usan en ciertas misiones y se colocan en un cofre al azar u otro lugar.
+entangling: >-
+  <strong>Enredadora:</strong>
+  Si este ataque causa uno o más impactos, el objetivo queda Fatigado. Si obtiene un impacto crítico, el objetivo
+  es derribado. Estos efectos se aplican aunque no se haya causado daño.
+fast: >-
+  <strong>Rápido:</strong>
+  Al realizar una acción de Movimiento, este personaje puede mover X casillas adicionales. Si un personaje tiene
+  esta capacidad de varias fuentes, usa el valor más alto: no se acumulan.
+first_strike: >-
+  <strong>Primer golpe:</strong>
+  Cuando este personaje entra en alcance cuerpo a cuerpo de un enemigo (incluso al ser colocado en la zona de juego
+  o al abrirse una puerta), obtiene de inmediato una acción gratuita de Ataque cuerpo a cuerpo.
+fly: >-
+  <strong>Volar:</strong>
+  Este personaje puede volar sobre el suelo con los siguientes beneficios: <br><br><ul>
+  <li>Trepar (Scramble)</li>
+  <li>Ignora el primer impacto de cualquier ataque de oportunidad contra él.</li>
+  <li>No puede ser derribado. Sigue sujeto a las demás partes de cualquier regla que normalmente lo derribaría.</li>
+  </ul>
+hawkeye: >-
+  <strong>Ojo de halcón:</strong>
+  Este ataque ignora la cobertura parcial y puede disparar a personajes trabados a cualquier alcance sin determinar
+  el objetivo al azar.
+hazardous: >-
+  <strong>Peligroso:</strong>
+  Cuando se vaya a usar este objeto, tira el dado azul. Con un impacto, se aplican los efectos normales del objeto.
+  Con una pifia (💀), el usuario sufre en su lugar los efectos mostrados junto al icono (como recibir contadores de
+  estado o perder clavijas). Con una cara en blanco, no se aplica ningún efecto.
+hidden_location: >-
+  <strong>Lugar oculto:</strong>
+  Roba la carta de Lugar oculto con el número de esta ficha. Devuelve la ficha a su reserva (la bolsa para las fichas
+  comunes o la reserva aparte en los demás casos).
+hit_and_run: >-
+  <strong>Golpear y huir:</strong>
+  Tras realizar un ataque cuerpo a cuerpo, si este personaje sigue trabado realizará un Movimiento gratuito
+  alejándose directamente del defensor, ignorando los ataques de oportunidad, si hay espacio para ello. No se trabará
+  con otros enemigos con este Movimiento.
+immobile: >-
+  <strong>Inmóvil:</strong>
+  Este personaje no puede Moverse ni ser movido salvo que una regla indique expresamente lo contrario.
+immunity: >-
+  <strong>Inmunidad:</strong>
+  Este icono aparece junto a otras capacidades y estados. Este personaje no sufre contadores ni efectos de la
+  capacidad mostrada.
+indestructible: >-
+  <strong>Indestructible:</strong>
+  Este objeto ignora cualquier regla que haría que se rompiera. Si tienes que determinar al azar un objeto que se
+  rompe, elige otro si es posible.
+infinite_ammo: >-
+  <strong>Munición infinita:</strong>
+  Cuando esta ficha se usa para un ataque a distancia, ignora las pifias (💀) que harían que te quedaras sin munición y
+  la descartaras.
+key: >-
+  <strong>Llave:</strong>
+  Un personaje que lleve este objeto puede cerrar o abrir con llave cualquier puerta o elemento de escenografía como
+  una acción sin esfuerzo.
+lasting: >-
+  <strong>Efecto duradero:</strong>
+  Los efectos de este objeto duran hasta el final de la ronda. Gira la ficha 180 grados como recordatorio. Si la ficha
+  se descarta tras su uso, colócala en tu tablero de personaje y descártala al final de la ronda.<br><br>
+  El usuario puede gastar X clavijas de Magia (máx. 2) para añadir X contadores de Recordatorio al objeto. En cada Fase
+  de evaluación, retira un contador de Recordatorio en lugar de descartar/girar el objeto.
+location_specific: >-
+  <strong>Específico del lugar:</strong>
+  Salvo que se indique lo contrario en las instrucciones de la misión, este objeto solo funciona en la misión en la que
+  se encontró, o en la siguiente si se compró en una Fase de mercado.
+loud: >-
+  <strong>Ruidoso:</strong>
+  Aumenta el Terror (Dread) en 1 cuando se use este objeto.
+lull: >-
+  <strong>Calma:</strong>
+  Reduce el Terror (Dread) en la cantidad indicada cuando se use este objeto.
+magic: >-
+  <strong>Magia:</strong>
+  Mientras este objeto esté en uso, el personaje puede aumentar su atributo de Magia en uno.
+magical_armour: >-
+  <strong>Armadura mágica:</strong>
+  Gasta una acción y hasta X clavijas de Magia para aumentar tu valor de Protección (Warded) en el número de clavijas
+  gastadas.<br><br>
+  Gira la ficha 180 grados para indicar que está activa. La ficha no puede usarse en esta posición.
+malacyte_enhancement: >-
+  <strong>Mejora de malacitos:</strong>
+  Este personaje puede lanzar hechizos con una clavija de Magia más de lo que permite su rango.
+malacyte_stability: >-
+  <strong>Estabilidad de malacitos:</strong>
+  Puedes descartar una clavija de Magia para repetir la tirada del dado de Magia.
+malacytic_conduit: >-
+  <strong>Conducto malacítico:</strong>
+  Este personaje no puede contener la energía mágica en su cuerpo. Al inicio de cada uno de sus turnos, añade una clavija
+  azul al medidor de Terror (Dread Tracker). Si está en un objeto, la regla se aplica mientras se lleve o se vista.
+master: >-
+  <strong>Amo:</strong>
+  Este icono aparece junto a otras capacidades en Compañeros o personajes Invocados. La capacidad vinculada se aplica al
+  personaje que lo controla mientras esté a corto alcance de este personaje.
+night_sight: >-
+  <strong>Visión nocturna:</strong>
+  Este personaje ignora todos los efectos de la Oscuridad.
+otherworldly: >-
+  <strong>De otro mundo:</strong>
+  Este personaje procede de otra dimensión. El icono no tiene efecto por sí solo, pero interactúa con otras reglas.
+pack: >-
+  <strong>Manada:</strong>
+  Estos personajes llegan en grupo. Cuando entren en juego, coloca el número de miniaturas indicado en lugar de un solo
+  personaje. Aun así, se activan por separado.
+parry: >-
+  <strong>Parada:</strong>
+  Cuando el usuario de este objeto sea objetivo de un ataque cuerpo a cuerpo, puedes tirar un dado de combate. Cada
+  impacto obtenido anula un impacto del ataque enemigo como si fuera armadura física. Después quedas Fatigado.
+piercing: >-
+  <strong>Perforante:</strong>
+  La armadura física no puede anular los impactos de esta arma.
+plunderer: >-
+  <strong>Saqueador:</strong>
+  Si este ataque causa daño, un objeto al azar del inventario del personaje defensor se dispersa. Si el ataque también
+  obtuvo un impacto crítico, el atacante puede quedarse el objeto en su lugar.
+poison: >-
+  <strong>Veneno:</strong>
+  Si esta arma obtiene un impacto crítico, el objetivo queda Envenenado, aunque no se haya causado daño.
+preparation: >-
+  <strong>Preparación:</strong>
+  Después de usar esta arma, gira la ficha 180 grados. No puede usarse en esta posición. Se necesita una acción para
+  volver a preparar el arma.
+purification: >-
+  <strong>Purificación:</strong>
+  Cuando se use esta capacidad, el personaje puede sustituir sus X clavijas negras de Salud situadas más a la derecha por
+  clavijas verdes.<br><br>
+  La capacidad especificará cuándo se aplica: por ejemplo, al Canalizar, al Descansar o al gastar una acción o Habilidad.
+quickstrike: >-
+  <strong>Golpe veloz:</strong>
+  Si esta arma obtiene un impacto crítico durante un ataque cuerpo a cuerpo, puedes Correr (Dash) o realizar otro ataque
+  (con esta u otra arma) gratis inmediatamente después de resolver el ataque inicial.
+rank: >-
+  <strong>Rango:</strong>
+  El nivel de poder de un PNJ. Los PNJ se activan por orden de rango, empezando por el más alto, y otras reglas y efectos
+  también pueden hacer referencia a su rango.
+reach: >-
+  <strong>Largo alcance cuerpo a cuerpo (Reach):</strong>
+  Esta arma puede usarse para realizar un Ataque cuerpo a cuerpo contra un enemigo situado hasta a X casillas, incluso en
+  diagonal. Salvo que estén en contacto, los personajes no se consideran trabados a ningún otro efecto, incluidos los
+  ataques de oportunidad.<br><br>
+  Con escenografía de varios niveles, esta regla también se aplica en vertical: las marcas de la regla sirven para
+  determinar a cuántas casillas está un objetivo de su atacante al medir en ángulo hacia arriba o hacia abajo. Mide desde
+  el nivel del suelo.
+reactive: >-
+  <strong>Reactivo:</strong>
+  Una vez por turno, si otro personaje empieza su turno o entra en una casilla dentro del alcance de ataque de este
+  personaje (de forma intencionada o no), este personaje realiza de inmediato un ataque gratuito contra él. Esto
+  interrumpe cualquier movimiento, y el personaje que se movía puede continuar su acción/turno después del ataque si
+  sobrevive.
+regeneration: >-
+  <strong>Regeneración (tipo de clavija):</strong>
+  Recupera X clavijas del tipo indicado en la Fase de evaluación. Si un personaje tiene esta capacidad de varias fuentes,
+  son acumulativas.
+relentless: >-
+  <strong>Implacable:</strong>
+  Un personaje atacado varias veces en una misma ronda por personajes con esta regla verá su armadura física reducida en 1
+  por cada ataque después del primero, hasta un mínimo de cero.<br><br>
+  Por ejemplo, el primer ataque de un personaje con Implacable usará el valor de armadura normal del defensor. El segundo lo
+  reducirá en 1, el tercero en 2, y así sucesivamente.
+re_roll: >-
+  <strong>Repetir tirada:</strong>
+  Si está en un arma, el personaje puede repetir la tirada de un único dado de combate cada vez que use el arma para atacar
+  o parar.
+rest: >-
+  <strong>Descanso:</strong>
+  Este icono aparece junto a otras capacidades y solo se usa durante una acción de Descanso. Este personaje puede descartar
+  la ficha para aplicar las capacidades mostradas.
+restore_action: >-
+  Este icono se encuentra en pociones y otros remedios. Al usarlo, tú u otro Aventurero en contacto obtenéis X acciones
+  adicionales (según el número indicado). Las acciones deben usarse en el turno actual del personaje y no pueden guardarse
+  para más tarde.
+restore_health: >-
+  Este icono se encuentra en pociones y otros remedios. Al usarlo, recupera X clavijas en tu medidor de salud o en el de otro
+  Aventurero en contacto (según el número indicado).
+restore_magic: >-
+  Este icono se encuentra en pociones y otros remedios. Al usarlo, recupera X clavijas en tu medidor de magia o en el de otro
+  Aventurero en contacto (según el número indicado).
+restore_skill: >-
+  Este icono se encuentra en pociones y otros remedios. Al usarlo, recupera X clavijas en tu medidor de habilidad o en el de
+  otro Aventurero en contacto (según el número indicado).
+retaliation: >-
+  <strong>Represalia:</strong>
+  Si este objeto/personaje bloquea al menos un impacto de un ataque cuerpo a cuerpo que obtenga alguna pifia, resuelve un
+  ataque contra el atacante con un dado por cada pifia (💀) obtenida.
+rope: >-
+  <strong>Cuerda:</strong>
+  Este personaje puede gastar una acción para colocar esta ficha en contacto con él. Mientras esté colocada, cualquier
+  personaje puede Escalar hacia arriba o hacia abajo desde ese lugar con un coste de una acción por nivel (altura de un
+  muro).<br><br>
+  Si se coloca en contacto con un hueco, los personajes pueden Saltar el hueco desde ese lugar, sumando 2 a su distancia
+  segura.
+rough_ground: >-
+  <strong>Terreno difícil:</strong>
+  Esta zona sigue las reglas de Terreno difícil con el valor indicado. Los personajes u objetos pueden tener este icono con
+  un valor negativo, que reduce en consecuencia el efecto de cualquier zona de Terreno difícil en la que se encuentren.
+scramble: >-
+  <strong>Trepar (Scramble):</strong>
+  El número superior es la altura o anchura máxima en casillas/pulgadas de los objetos/personajes sobre los que el personaje
+  puede subir o pasar como parte de una acción de Movimiento normal: no necesita Escalarlos ni gastar acciones, igual que un
+  personaje normal que sube unas escaleras.<br><br>
+  El número inferior es la distancia segura del personaje para saltar hacia abajo o cruzar.
+sharp: >-
+  <strong>Afilada:</strong>
+  Si esta arma obtiene un impacto crítico, el objetivo queda Herido, aunque no se haya causado daño.
+shield_block: >-
+  <strong>Bloqueo con escudo:</strong>
+  Este personaje puede gastar una acción para alzar el escudo: toma esta ficha de su inventario y colócala junto a su
+  miniatura para obtener los efectos mostrados dentro del icono de escudo. La ficha vuelve al inventario en cuanto el
+  usuario: <br><br><ul>
+  <li>Realiza cualquier acción que no sea Movimiento o Correr</li>
+  <li>Sufre daño</li>
+  <li>Queda Aturdido</li>
+  </ul> <br><br>
+  El personaje también puede alzar el escudo cuando es atacado fuera de su propio turno, antes de tirar los dados. Tras el
+  ataque, el personaje queda Fatigado.<br><br>
+  Solo puede alzarse un escudo a la vez.
+size: >-
+  <strong>Tamaño:</strong>
+  Este personaje es más pequeño o más grande que un humano medio y se aplican reglas adicionales, sobre todo para la LdV,
+  Empujar y Mover objetos.
+stars: >-
+  <strong>Estrellas arrojadizas:</strong>
+  Las estrellas arrojadizas son armas en sí mismas: no necesitan una ficha de Equipo aparte, y la propia ficha de Arma se
+  descarta si se agotan.
+skill: >-
+  <strong>Habilidad:</strong>
+  El personaje puede usar la habilidad mostrada hasta el nivel indicado, exactamente como si estuviera en su tablero de
+  Clase.
+stash: >-
+  <strong>Alijo:</strong>
+  Este objeto puede descartarse al instante cuando se encuentra para sumar su valor a tu Alijo: no es necesario colocarlo en
+  el inventario de un Aventurero.
+terrifying: >-
+  <strong>Aterrador:</strong>
+  Si este personaje obtiene un impacto crítico al atacar, el objetivo queda Aterrorizado.<br><br>
+  Si un personaje enemigo termina su turno a corto alcance de este personaje, tira el dado de Magia. Con un 1, ese personaje
+  queda Aterrorizado.
+trap: >-
+  <strong>Trampa:</strong>
+  Este objeto es una trampa que puede colocar un Aventurero. Puede realizar una acción de Interactuar para armarla y colocarla
+  en una casilla adyacente.<br><br>
+  Los PNJ no perciben la trampa y no modifican su ruta para evitarla. La trampa se activa de inmediato cuando un enemigo entra
+  en su casilla o en una adyacente, y sus efectos se resuelven contra ese enemigo. Después, pon la ficha boca abajo: no volverá
+  a activarse en esta ronda. Ponla de nuevo boca arriba en la Fase de evaluación. Cada vez que se resuelva la trampa, tira un
+  dado. Con un 💀, descarta la ficha.<br><br>
+  Los Aventureros pueden recoger el objeto.
+trap_description: >-
+  Trampas - ¡Revelar una de estas fichas durante una Búsqueda activa de inmediato la trampa contra el Aventurero que la
+  encontró! Las trampas robadas fuera de una acción de Buscar (p. ej., al robar equipo para un PNJ) se devuelven a la bolsa sin
+  efecto y se roba una ficha nueva. Las trampas no pueden comprarse ni venderse.
+trap_melee: >-
+  Trampas - ¡Revelar una de estas fichas durante una Búsqueda activa de inmediato la trampa contra el Aventurero que la
+  encontró! Realiza un ataque cuerpo a cuerpo contra el personaje que activó la trampa.
+unreliable: >-
+  <strong>Poco fiable:</strong>
+  Si un ataque con esta arma obtiene un solo 💀, se ha encasquillado. Gira la ficha 180 grados. No puede usarse en esta
+  posición. Se necesita una acción para volver a preparar el arma. Si obtiene dos o más 💀, se ha roto.
+unsanctioned: >-
+  <strong>No autorizado (Unsanctioned):</strong>
+  Este personaje sigue las reglas de los Maladaar no autorizados.
+vampiric: >-
+  <strong>Vampírico (tipo de clavija):</strong>
+  Si este ataque obtiene un impacto crítico, el objetivo pierde, si es posible, una clavija del tipo indicado, además del daño
+  causado. Si aparecen varios tipos, el objetivo pierde del que más tenga (a elección del atacante en caso de empate). Si se
+  perdió una clavija, el atacante recupera una del mismo tipo si es posible. Si no puede, queda Bendecido si es posible.
+vicious: >-
+  <strong>Despiadada:</strong>
+  Los impactos normales del dado azul en los ataques realizados con esta arma son impactos críticos.
+volatile: >-
+  <strong>Volátil:</strong>
+  Si este ataque obtiene un 💀 en el dado azul, el usuario sufre un daño. Después, todos los personajes adyacentes sufren un
+  ataque con el mismo número de dados que el ataque original y la regla Ardiente.
+worthy_opponent: >-
+  <strong>Digno oponente:</strong>
+  Si un Aventurero derrota a este personaje, su grupo gana un Renombre. El personaje debe ser derrotado con un ataque o efecto
+  directo: la muerte por efectos retardados como Envenenado o Herido no otorga Renombre.<br><br>
+  Este personaje solo puede aparecer una vez por misión. Una vez que haya llegado, se ignora cualquier otra regla que haría
+  entrar en juego a otro, incluso después de haber sido derrotado.
+adamantine_elixir: >-
+  <strong>Elixir de adamantio:</strong>
+  Mientras dure su efecto, esta poción otorga Inmunidad a los siguientes efectos: Aplastante, Ardiente, Enredadora, Veneno,
+  Afilada, Aterrador, y además aumenta en 2 la armadura física del usuario. Este aumento de armadura no dificulta el uso de
+  la magia.
+blessed_water: >-
+  <strong>Agua bendita:</strong>
+  Este objeto solo puede usarse para atacar a Revenants (reanimados).
+camping_gear: >-
+  <strong>Equipo de acampada:</strong>
+  El grupo puede repetir todas las tiradas de Naturaleza salvaje en la fase de descanso.
+cordial_of_cognisance: >-
+  <strong>Licor de cognición:</strong>
+  Cuando se use este objeto, el personaje gana tres de Experiencia y puede asignarla de inmediato a su tablero de Clase. Las
+  Habilidades y Hechizos elegidos pueden usarse en esta ronda. Recomendamos marcar las mejoras en otro color, ya que son
+  temporales.<br><br>
+  Cuando se descarte la ficha, el personaje pierde dos de los PX y Habilidades/Hechizos obtenidos.<br><br>
+  Ten en cuenta que los personajes solo Suben de nivel en la Fase de avance.
+daemon_mantle: >-
+  <strong>Manto demoníaco:</strong>
+  Este objeto puede usarse para lanzar el hechizo Reorganizar células con X = 5. No se gastan clavijas ni se tira el dado de
+  Magia. Gira la ficha 180 grados: no puede usarse durante el resto de la partida.
+doorbuster: >-
+  <strong>Revientapuertas:</strong>
+  Este objeto añade tres dados al valor de combate sin armas de un personaje, solo contra elementos de escenografía.
+gas_trap: >-
+  <strong>Trampa de gas:</strong>
+  Se resuelve como un Ataque a distancia con Explosión contra el personaje que la activó. No causa daño. En su lugar, cada
+  objetivo recibe un contador de Fatigado por impacto.
+maladaar_almanac: >-
+  <strong>Almanaque del Maladaar:</strong>
+  Los personajes deben tener un medidor de hechizos en su tablero de Clase para usar este objeto. El usuario marca tantos
+  espacios como su rango (y marca uno nuevo cuando alcanza un nuevo rango). Por cada espacio marcado, el usuario puede aprender
+  un nuevo hechizo como si hubiera gastado PX. Márcalos con una X en la carta de referencia de Maladaar.<br><br>
+  Si después de una misión otro personaje lleva este objeto, borra los espacios rellenados aquí y el espacio correspondiente de
+  la carta de referencia del personaje.
+mystic_grimoire: >-
+  <strong>Grimorio místico:</strong>
+  El personaje que lleve este objeto puede aprender hechizos de un nivel superior a su rango. Los hechizos aprendidos se
+  conservan aunque el personaje deje de tener el objeto.
+oblivions_echo: >-
+  <strong>Eco del Olvido:</strong>
+  Este artilugio canaliza el Crisol de la Resurrección. El usuario puede Interactuar con el objeto como si Interactuara con un
+  Crisol. Se aplican las mismas reglas.
+sceptre_of_dominion: >-
+  <strong>Cetro de dominio:</strong>
+  El personaje con este objeto puede Persuadir a cualquier personaje para que haga cualquier cosa (salvo que los Aventureros de
+  otros grupos no se unirán a ti). Los PNJ sin valor de Persuasión usan su rango en su lugar.
+sledge_of_burden: >-
+  <strong>Trineo de carga:</strong>
+  Este personaje se considera de un tamaño mayor a efectos de mover objetos.
+tome_of_revenance: >-
+  <strong>Tomo de los Revenants:</strong>
+  Este objeto permite al usuario repetir las tiradas de ataques y efectos solo contra Revenants (reanimados).
+fireball: >-
+  <strong>Bola de fuego:</strong>
+  Magia elemental - Acción - Requiere una fuente de fuego dentro del alcance del lanzador y del objetivo. Realiza un ataque a
+  distancia desde la fuente de fuego con X dados, Explosión y Ardiente.
+spell_nausea: >-
+  <strong>Náusea:</strong>
+  Magia vicaria - Acción - El objetivo queda Envenenado.
+focused_energy: >-
+  <strong>Energía concentrada:</strong>
+  Magia elemental - Acción - Realiza un ataque a distancia con X dados, Aplastante y Afilada.
+harpoons: >-
+  <strong>Arpones:</strong>
+  Esta arma necesita munición para disparar. Para dispararla debes tener una ficha de munición correspondiente en tu inventario.
+  Cuando se use, descarta la ficha de munición.
+steel: >-
+  <strong>Acero:</strong>
+  Suele encontrarse en armas y armaduras desechadas que pueden volver a forjarse para darles una nueva vida en el campo de
+  batalla.
+wood: >-
+  <strong>Madera:</strong>
+  Otro material común que abunda en tablones o astas de armas. Puede reutilizarse para nuevas armas o escudos, o incluso tallarse
+  para hacer recuerdos.
+textiles: >-
+  <strong>Textiles:</strong>
+  Diversos tejidos, incluido el cuero, con los que los artesanos del gremio pueden confeccionar ropa nueva e incluso armaduras.
+riches: >-
+  <strong>Riquezas:</strong>
+  Materiales opulentos como metales y piedras preciosas o pieles de animales raros añaden refinamiento a una gran variedad de
+  objetos.
+herbs: >-
+  <strong>Hierbas:</strong>
+  Estas plantas tienen propiedades medicinales y pueden usarse para pociones y otros remedios.
+fungus: >-
+  <strong>Hongos:</strong>
+  Omnipresentes en el húmedo entorno de una mazmorra, ciertos tipos de hongos también pueden ser medicinales, aunque alucinógenos,
+  y se sabe que afectan al Maladum de una persona.
+minerals: >-
+  <strong>Minerales:</strong>
+  Pueden extraerse del propio suelo y a menudo se usan como suplemento para agudizar la mente y mejorar el cuerpo. Son un
+  ingrediente habitual de las pociones de hierbas.
+keltic_steel: >-
+  <strong>Acero kéltico:</strong>
+  Presente en las armas más caras e incluso en monedas, el mineral de kelt puede fundirse con hierro para crear esta aleación gris
+  azulada. Las armas de acero kéltico son más resistentes y fáciles de manejar.
+graam_ore: >-
+  <strong>Mineral de graam:</strong>
+  El graam es un conductor del Maladum y puede trabajarse para sintonizar objetos inanimados con los malacitos de un usuario, lo que
+  le permite canalizar sus capacidades mágicas.
+powdered_drakon_bone: >-
+  <strong>Polvo de hueso de drakon:</strong>
+  Puede tomarse en bruto para obtener una descarga de adrenalina o combinarse en tónicos para potenciar sus efectos. Incluso puede
+  incorporarse al acero.
+issen_oil: >-
+  <strong>Aceite del Issen:</strong>
+  Extraída del lecho rico en Maladum del río Issen, es una sustancia muy inflamable que se usa para dotar a las armas del poder del
+  fuego o crear potentes explosivos.
+serpent_venom: >-
+  <strong>Veneno de serpiente:</strong>
+  Las toxinas destiladas de diversas serpientes venenosas y otras criaturas mortíferas pueden untarse en hojas o incluso infundirse
+  mágicamente en objetos para transmitir sus propiedades letales a nuevas víctimas.
+alary_carapace: >-
+  <strong>Caparazón de alary:</strong>
+  Esta quitina iridiscente es, de algún modo, hermosa y aterradora a la vez. Se considera que trae suerte, y los Aventureros pagan
+  más de la cuenta por incrustarla en su equipo.
+extract_of_maladite: >-
+  <strong>Extracto de maladita:</strong>
+  Esta roca rica en malacitos puede fundirse e infundirse en armas y armaduras para proteger al usuario de los ataques mágicos.
+necrotic_fluids: >-
+  <strong>Fluidos necróticos:</strong>
+  El brebaje químico creado por el Malagaunt puede usarse para transmitir a los objetos su capacidad de manipular las fuerzas
+  vitales.
+blast: >-
+  <strong>Explosión:</strong>
+  Este objeto tiene un efecto de explosión. Las armas explosivas no solo afectan al objetivo, sino también a todos los que estén en
+  las casillas circundantes. ¡Aunque fallen, pueden causar daño!<br><br>
+  Si se obtienen dos o más pifias (💀), el punto de impacto de la explosión se desplaza una casilla en la dirección que elija el
+  jugador del objetivo (o al azar si es un PNJ).<br><br>
+  La misma tirada de ataque se resuelve contra cada personaje de las ocho casillas adyacentes, pero con un impacto menos.<br><br>
+  Sigue resolviendo el ataque contra los personajes de las casillas siguientes, reduciendo los impactos en uno, hasta que no quede
+  ninguno.
+range_plus_1: >-
+  <strong>Alcance +1:</strong>
+  Este objeto añade un dado adicional al ataque a distancia.
+remove_poison: >-
+  <strong>Eliminar veneno:</strong>
+  Este objeto puede usarse para retirar contadores de Envenenado de un personaje.
+remove_wounded: >-
+  <strong>Eliminar herida:</strong>
+  Este objeto puede usarse para retirar contadores de Herido de un personaje.
+spell_illusion: >-
+  <strong>Ilusión:</strong>
+  Coloca una Ilusión en una casilla vacía dentro del alcance y la LdV tanto del lanzador como de un enemigo elegido. El enemigo queda
+  distraído.
+regen_magic: >-
+  <strong>Regeneración de magia:</strong>
+  Este objeto recupera una clavija de Magia en la Fase de evaluación.
+spell_cocoon: >-
+  <strong>Capullo (Magia elemental):</strong>
+  Obtén los beneficios de una acción de Descanso, sin importar los enemigos que haya en la sala o a corto alcance y en LdV (los enemigos
+  trabados con un personaje que Descansa siguen impidiéndolo con normalidad). Los personajes cercanos pueden Descansar como parte del
+  hechizo: afecta hasta a X personajes (incluido el lanzador) con un alcance de X casillas.
+spell_invisibility: >-
+  <strong>Invisibilidad (Magia próxima):</strong>
+  Obtén los efectos indicados hasta el final de la ronda.<br><br>
+  X=1: No puedes ser objetivo de enemigos más allá de corto alcance.<br><br>
+  X=2: No puedes ser objetivo de enemigos no adyacentes. No bloqueas la LdV.<br><br>
+  X=3: No puedes ser objetivo. Ignoras los ataques de oportunidad, pero puedes seguir realizándolos. No bloqueas la LdV. Solo bloqueas el
+  movimiento si así lo decides.
+spell_rearrange_cells: >-
+  <strong>Reorganizar células (Magia próxima):</strong>
+  Muta temporalmente tu cuerpo en el de una bestia. Aumenta los siguientes atributos en un total de X+2 en cualquier
+  combinación:<br><br>
+  Cuerpo a cuerpo (máx. 4)<br>
+  Armadura (máx. 3)<br>
+  Movimiento (máx. 2)<br><br>
+  En lugar de aumentar un atributo, puedes añadir cualquiera de los siguientes efectos a tu ataque: aplastante / afilada / golpe veloz /
+  enredadora / despiadada<br><br>
+  Anota estos aumentos.<br><br>
+  Aumenta tu tamaño en 1, o en 2 y pasa a ser Aterrador si X=3 o más.<br><br>
+  Mientras estés mutado no puedes usar ningún equipo, aunque puedes seguir llevándolo.<br><br>
+  Coloca X contadores de Recordatorio en tu tablero de personaje. Retira un contador en cada Fase de evaluación. Los efectos duran hasta que
+  se retire el último contador.
+gem: Gemas, oro o dinero - estos objetos no se usan durante la partida, pero serán valiosos al comerciar entre misiones, así que conviene dejarles espacio en tu inventario.
+2_actions: Usar este objeto/arma cuesta 2 acciones.
+starting_magic: >-
+  <strong>Magia inicial:</strong>
+  Este objeto aumenta la Magia inicial de un personaje. El número indicado es la cantidad de Magia inicial que se gana.
+skill_camouflage_level_1: >-
+  <strong>Habilidad: Camuflaje (nv. 1):</strong>
+  (1) Mientras estés en contacto con cualquier muro, no puedes ser objetivo durante el resto de la ronda. Los enemigos pueden moverse por
+  casillas adyacentes sin detenerse ni provocar ataques de oportunidad tuyos, y no pueden terminar un movimiento en contacto contigo. No
+  bloqueas la LdV de ninguna manera.
+skill_camouflage_level_2: >-
+  <strong>Habilidad: Camuflaje (nv. 2):</strong>
+  (2) Realiza una acción de Movimiento o de Ataque a distancia. Mientras estés en contacto con cualquier escenografía, no puedes ser objetivo
+  durante el resto de la ronda. Los enemigos pueden moverse por casillas adyacentes sin detenerse ni provocar ataques de oportunidad tuyos, y
+  no pueden terminar un movimiento en contacto contigo. No bloqueas la LdV de ninguna manera.
+skill_intimidating_1: >-
+  <strong>Habilidad: Intimidante (nv. 1):</strong>
+  (1) Reacción: úsala cuando se active un enemigo en LdV. Puedes elegir el objetivo del enemigo para la ronda entre los personajes válidos que
+  pueda ver, aunque ya esté trabado y/o haya otro objetivo más cerca.
+skill_intimidating_2: >-
+  <strong>Habilidad: Intimidante (nv. 2):</strong>
+  (2) Reacción: úsala cuando un enemigo entre en LdV o empiece su turno en LdV. Su turno termina de inmediato y queda Aturdido.<br><br>
+  <strong>Pasiva:</strong> Como una acción sin esfuerzo, puedes realizar una acción con cualquier personaje aliado a corto alcance. Ese personaje
+  queda Fatigado.
+skill_tracking_level_1: >-
+  <strong>Habilidad: Rastreo (nv. 1):</strong>
+  (1) Mira las tres primeras cartas del mazo de Eventos.
+skill_tracking_level_2: >-
+  <strong>Habilidad: Rastreo (nv. 2):</strong>
+  (2) Según el Terror (Dread) actual, tira la llegada de todos los PNJ que deban llegar en esta ronda y colócalos junto a los Puntos de entrada
+  correspondientes. No pueden usarse Puntos de tumba ni ningún otro lugar de llegada a corto alcance de este Aventurero. Después puedes mover los
+  PNJ de un Punto de entrada a otro distinto. Su llegada no volverá a tirarse en esta ronda: simplemente se activarán y entrarán en la zona de
+  juego con normalidad.<br><br>
+  <strong>Pasiva:</strong> Si alguna regla hace que tu Punto de reunión se intercambie con un Punto de entrada al azar, puedes tirar el dado de
+  Magia dos veces y elegir el resultado que prefieras.
+skill_fortified_mind_level_1: >-
+  <strong>Habilidad: Mente fortificada (nv. 1):</strong>
+  (1) Úsala antes de lanzar un hechizo de Acción para lanzarlo mientras estás trabado.
+skill_fortified_mind_level_2: >-
+  <strong>Habilidad: Mente fortificada (nv. 2):</strong>
+  (2) Reacción: úsala cuando un personaje aliado a corto alcance sufra un ataque. Usa la armadura mágica de este personaje para anular impactos.
+  Pueden usarse clavijas de Magia de cualquier combinación de este personaje y el personaje objetivo para potenciar la armadura. Los efectos del
+  dado de Magia se aplican a este personaje.
+skill_inspiring_level_1: >-
+  <strong>Habilidad: Inspirador (nv. 1):</strong>
+  (1) Retira un contador de Aterrorizado de un personaje aliado a corto alcance.
+skill_inspiring_level_2: >-
+  <strong>Habilidad: Inspirador (nv. 2):</strong>
+  (2) Reacción: úsala después de derrotar a un enemigo. Todos los demás personajes aliados a corto alcance pueden retirar un contador de
+  Aterrorizado O realizar una acción.<br><br>
+  <strong>Pasiva:</strong> Cualquier otro personaje aliado que empiece su turno a corto alcance y en LdV de este personaje retira un contador de
+  Aterrorizado antes de activarse.
+skill_inspiring_level_3: >-
+  <strong>Habilidad: Inspirador (nv. 3):</strong>
+  (3) Todos los personajes aliados a corto alcance (incluido este) retiran todos los contadores de Aterrorizado y Fatigado. Después, cada uno puede
+  realizar una acción.
+skill_disarm_1: >-
+  <strong>Desarmar (nv. 1):</strong>
+  (1) Reacción: úsala después de sufrir un ataque cuerpo a cuerpo en el que no hayas recibido daño. El arma que usó el atacante se retira de su
+  tablero y se dispersa.
+skill_disarm_2: >-
+  <strong>Desarmar (nv. 2):</strong>
+  (2) Reacción: úsala después de sufrir un ataque cuerpo a cuerpo en el que no hayas recibido daño. El arma que usó el atacante se retira de su
+  tablero y se añade al tuyo. Si no tienes espacio para ella, suéltala o suelta otro objeto que lleves.
+skill_frenzy_1: >-
+  <strong>Frenesí (nv. 1):</strong>
+  (1) Úsala antes de realizar un ataque cuerpo a cuerpo. Añade dos dados al ataque.
+skill_frenzy_2: >-
+  <strong>Frenesí (nv. 2):</strong>
+  (2) Úsala antes de realizar un ataque cuerpo a cuerpo. Añade tres dados al ataque.
+skill_frenzy_3: >-
+  <strong>Frenesí (nv. 3):</strong>
+  (3) Úsala antes de realizar un ataque cuerpo a cuerpo. Añade cuatro dados al ataque. Tras tirar los dados, puedes repartir los impactos obtenidos
+  entre cualquier número de enemigos al alcance de tu arma. Cualquier otro efecto, como Aplastante, se aplica a todos los enemigos que reciban un
+  impacto.
+  <br><br><strong>Pasiva:</strong> Obtienes Primer golpe.
+skill_nature_1: >-
+  <strong>Uno con la naturaleza (nv. 1):</strong>
+  (1) Úsala durante una acción de Búsqueda general para buscar provisiones, tomando los objetos indicados abajo además de los robados. Tira el dado
+  de Magia.<br><br>
+  1: No encuentras nada más que el objeto robado.<br>
+  2-3: Toma una ficha de Morsel o Herbs.<br>
+  4-5: Toma una ficha de Provisions o Fungus.<br>
+  6: Toma una ficha de Remedy o Minerals.<br>
+  <strong>Pasiva:</strong> Al permanecer en la Naturaleza salvaje en la Fase de descanso, puedes tirar una vez en la tabla anterior por cada personaje
+  con esta habilidad.
+skill_ambush_1: >-
+  <strong>Emboscada (nv. 1):</strong>
+  (1) <strong>Reacción:</strong> Úsala cuando un enemigo termine un movimiento a 4 casillas o menos y estés en cobertura total o parcial. Realiza una
+  acción de Ataque a distancia contra ese enemigo. Puedes Correr antes o después de esta acción.
+skill_ambush_2: >-
+  <strong>Emboscada (nv. 2):</strong>
+  (2) <strong>Reacción:</strong> Úsala cuando un enemigo termine un movimiento a 4 casillas o menos y estés en cobertura total o parcial. Realiza una
+  acción de Movimiento y después un Ataque contra ese enemigo. Puedes Correr antes o después de esta acción.
+skill_persuasion_1: >-
+  <strong>Habilidad: Persuasión (nv. 1):</strong>
+  (1) Úsala antes de realizar una tirada de Persuadir. Añade dos impactos automáticos a la tirada.
+skill_persuasion_2: >-
+  <strong>Habilidad: Persuasión (nv. 2):</strong>
+  (2) Realiza una acción de Persuadir contra un Aventurero de otro grupo para intentar disuadirlo de su misión. Recibe un contador de Fatigado por cada
+  impacto no bloqueado.
+  <br/><br/>
+  <strong>Pasiva:</strong> Añade un dado adicional a tus tiradas de Persuadir.
+skill_persuasion_3: >-
+  <strong>Habilidad: Persuasión (nv. 3):</strong>
+  (3) Realiza una acción de Persuadir contra cualquier personaje, añadiendo tres impactos automáticos. Se aplican las opciones normales, salvo que los
+  Aventureros de otros grupos no se unirán a ti.
+skill_tricks_of_the_trade_1: >-
+  <strong>Habilidad: Trucos del oficio (nv. 1):</strong>
+  (1) Puedes cerrar o abrir con llave una puerta o elemento de escenografía en contacto, O puedes usarla al Buscar, después de robar fichas, para ignorar
+  sin efecto cualquier ficha de Trampa robada.
+skill_distraction_1: >-
+  <strong>Habilidad: Distracción (nv. 1):</strong>
+  (1) Un personaje a medio alcance y en LdV queda Fatigado.
+skill_smithing_1: >-
+  <strong>Habilidad: Herrería (nv. 1):</strong>
+  (1) Durante una misión, gasta una acción para Reparar un objeto roto como si visitaras el Gremio de Artesanos, sin coste. Los objetos que puedes reparar
+  dependen de X:<br/><br/>
+  1: Común<br/>
+  2: Común o Poco común<br/>
+  3: Cualquier objeto<br/><br/>
+  <strong>Fase de mercado:</strong> Repara un objeto como se indica arriba, sin coste.
+skill_entertainer_1: >-
+  <strong>Habilidad: Animador (nv. 1):</strong>
+  (1) Retira un contador de Fatigado de otro personaje a corto alcance.<br><br>
+  <strong>Fase de descanso:</strong> Suma hasta 2 a cualquier tirada de Posada sin gastar renombre.
+skill_entertainer_2: >-
+  <strong>Habilidad: Animador (nv. 2):</strong>
+  (2) Úsala al Descansar. Bendice a cada personaje aliado (incluido este) a corto alcance. Puedes aumentar el nivel de Terror (Dread) hasta en dos para
+  Bendecir a cada personaje ese mismo número de veces adicionales.<br><br>
+  <strong>Fase de descanso:</strong> Al final de la fase, Bendice a todos los personajes de tu grupo.
+skill_reflexes_1: >-
+  <strong>Habilidad: Reflejos (nv. 1):</strong>
+  (1) <strong>Reacción:</strong> Úsala cuando un enemigo se trabe contigo. En cualquier orden, realiza una acción de Movimiento, ignorando los ataques de
+  oportunidad, y una acción de Ataque.<br><br>
+  <strong>Pasiva:</strong> Ignora un impacto obtenido contra ti durante cualquier ataque de oportunidad.
+skill_impervious_1: >-
+  <strong>Habilidad: Imperturbable (nv. 1):</strong>
+  (1) <strong>Reacción:</strong> Úsala siempre que fueras a recibir un contador de estado de cualquier tipo. Descarta el contador sin efecto.
+skill_impervious_2: >-
+  <strong>Habilidad: Imperturbable (nv. 2):</strong>
+  (2) Obtén +2 de Armadura hasta el final de la ronda.
+skill_impervious_3: >-
+  <strong>Habilidad: Imperturbable (nv. 3):</strong>
+  (3) Recupera 1 de Salud. Puede superar tu nivel inicial siempre que haya espacio en tu tablero. Puedes descartar los contadores de estado que
+  quieras.<br><br>
+  Además, hasta el final de la ronda ignoras todo el daño, resistes todos los hechizos sin gastar clavijas y descartas todos los contadores de estado sin
+  efecto.

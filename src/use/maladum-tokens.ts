@@ -1,8 +1,10 @@
 import { useTokens } from '@/store/tokens.ts'
 import { useProducts } from '@/store/products.ts'
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 
 export function useMaladumTokens() {
+    const { t } = useI18n()
     const tokens = useTokens()
     const products = useProducts()
 
@@ -12,7 +14,7 @@ export function useMaladumTokens() {
 
     const qSummary = computed(() =>
         tokens.q.length > 0
-            ? `Search results for: <strong>${tokens.q}</strong>`
+            ? `${t('search_results')}: <strong>${tokens.q}</strong>`
             : '',
     )
 

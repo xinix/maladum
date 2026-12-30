@@ -9,6 +9,7 @@ dark_mode: Dark mode
 owned_products: My Maladum collection
 clear_filter: Clear filter
 search_placeholder: Search for ...
+search_results: Search results for
 install_app: Install the app
 buy-me-a-coffee: Buy me a coffee
 buy-now: Buy now
@@ -20,6 +21,8 @@ en: English
 nl: Nederlands
 fr: Français
 de: Deutsch
+es: Español
+it: Italiano
 translated-by: Translated by
 translator: Nico Van den Winckel
 about-me: >-
