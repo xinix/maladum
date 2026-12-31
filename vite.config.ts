@@ -2,7 +2,6 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import mkcert from 'vite-plugin-mkcert'
 import { resolve } from 'path'
-import { createHtmlPlugin } from 'vite-plugin-html'
 import { VitePWA } from 'vite-plugin-pwa'
 
 const hash = Math.floor(Math.random() * 90000) + 10000
@@ -36,29 +35,18 @@ export default defineConfig({
     plugins: [
         vue(),
         mkcert(),
-        createHtmlPlugin({
-            minify: false,
-            pages: [
-                {
-                    filename: 'index.html',
-                    template: 'index.html',
-                    injectOptions: {
-                        data: {
-                            version: process.env.npm_package_version,
-                        },
-                    },
-                },
-                {
-                    filename: '404.html',
-                    template: '404.html',
-                    injectOptions: {
-                        data: {
-                            version: process.env.npm_package_version,
-                        },
-                    },
-                },
-            ],
-        }),
+        {
+            // Fills in <%- version %> in index.html and 404.html
+            name: 'html-version',
+            transformIndexHtml: {
+                order: 'pre',
+                handler: (html) =>
+                    html.replace(
+                        /<%-\s*version\s*-?%>/g,
+                        process.env.npm_package_version ?? '',
+                    ),
+            },
+        },
         VitePWA({
             registerType: 'autoUpdate',
             includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'logo.svg'],
